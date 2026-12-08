@@ -1,0 +1,25 @@
+{
+  "name": "mcp-business-pdf-field-extractor",
+  "version": "1.0.3",
+  "description": "MCP server for Business PDF Field Extractor. Invoice, purchase order, and contract fields from PDFs, with line items and OCR for scans. No AI. Runs on Apify.",
+  "mcpServers": {
+    "mcp-business-pdf-field-extractor": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-business-pdf-field-extractor"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
