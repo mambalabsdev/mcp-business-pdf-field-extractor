@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-business-pdf-field-extractor"
+        "@mambalabsdev/mcp-business-pdf-field-extractor@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
