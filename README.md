@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Business PDF Field Extractor actor on Apify. Read invoices, purchase orders, and contracts from PDFs as fixed fields.
 
+![Business PDF Field Extractor output sample](docs/screenshots/business-pdf-field-extractor.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
